@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.9" tiledversion="1.9.2" orientation="orthogonal" renderorder="right-down" width="15" height="10" tilewidth="32" tileheight="32" infinite="0" nextlayerid="8" nextobjectid="53">
+ <editorsettings>
+  <export target="../../rickdangerous.js" format="js"/>
+ </editorsettings>
+ <tileset firstgid="1" name="mapa1" tilewidth="32" tileheight="32" tilecount="208" columns="8">
+  <image source="sa2.png" trans="ff00ff" width="256" height="832"/>
+ </tileset>
+ <tileset firstgid="209" name="rick" tilewidth="32" tileheight="32" tilecount="32" columns="8">
+  <image source="rick.png" trans="ff00ff" width="259" height="131"/>
+ </tileset>
+ <tileset firstgid="241" name="goolu" tilewidth="32" tileheight="32" tilecount="32" columns="8" objectalignment="topleft">
+  <image source="goolu.png" trans="ff00ff" width="262" height="130"/>
+ </tileset>
+ <tileset firstgid="273" name="spikes" tilewidth="32" tileheight="32" tilecount="32" columns="8">
+  <image source="goolu.png" trans="ff00ff" width="262" height="130"/>
+ </tileset>
+ <tileset firstgid="305" name="dragulj" tilewidth="32" tileheight="32" tilecount="32" columns="8" objectalignment="topleft">
+  <image source="dragulj.png" trans="ff00ff" width="268" height="131"/>
+ </tileset>
+ <layer id="1" name="Pozadina" width="15" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+18,18,45,45,45,45,0,0,29,45,45,45,0,0,0,
+0,18,26,26,26,26,26,26,26,26,26,0,0,0,0,
+0,0,26,108,30,30,30,30,30,30,30,158,0,0,0,
+0,0,0,0,108,108,0,0,0,0,0,108,38,45,0,
+0,0,0,0,108,45,0,45,45,108,158,45,45,45,0,
+0,0,0,0,0,0,0,108,0,0,0,0,0,0,0,
+0,0,0,0,0,0,108,109,101,109,108,108,0,0,0,
+0,0,0,0,0,0,108,108,108,108,108,108,149,149,149,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="2" name="Platforma" width="15" height="10">
+  <data encoding="csv">
+9,10,1,1,1,1,1,1,1,1,1,1,1,1,8,
+0,0,0,0,0,0,27,28,0,0,0,0,14,15,8,
+27,0,0,0,0,0,0,0,0,0,0,155,24,8,8,
+33,27,0,0,0,0,0,0,0,0,0,0,24,8,8,
+50,50,50,51,0,0,155,155,155,155,155,0,0,0,16,
+58,58,58,59,0,0,156,0,0,0,0,0,0,0,96,
+58,58,58,58,50,50,59,0,155,155,155,155,103,104,56,
+57,58,58,58,58,58,0,0,0,0,0,0,103,104,56,
+65,66,58,58,201,201,0,0,0,0,0,0,0,0,0,
+58,58,58,201,201,201,195,195,195,195,195,195,198,198,198
+</data>
+ </layer>
+ <objectgroup id="4" name="items">
+  <properties>
+   <property name="class" value="items"/>
+  </properties>
+  <object id="30" name="maska1" gid="252" x="352" y="38.6667" width="32" height="32"/>
+  <object id="31" name="maska2" gid="252" x="160" y="165.334" width="32" height="32"/>
+  <object id="32" name="maska3" gid="252" x="418.667" y="164.667" width="32" height="32"/>
+  <object id="33" name="eksploziv" gid="243" x="446.167" y="35.3333" width="26" height="23.33"/>
+  <object id="43" name="spike1" gid="331" x="61.3234" y="106.115" width="32" height="32"/>
+  <object id="44" name="spike2" gid="331" x="78.3026" y="106.782" width="32" height="32"/>
+  <object id="45" name="spike3" gid="331" x="123.845" y="170.896" width="32" height="32"/>
+  <object id="46" name="spike4" gid="331" x="140.333" y="172.23" width="32" height="32"/>
+  <object id="47" name="spike5" gid="331" x="188.188" y="267.575" width="32" height="32"/>
+  <object id="48" name="spike6" gid="331" x="205.688" y="267.168" width="32" height="32"/>
+  <object id="51" name="strelica" gid="254" x="456" y="260.667" width="32" height="32"/>
+ </objectgroup>
+ <layer id="3" name="rick" width="15" height="10">
+  <properties>
+   <property name="class" value="rick"/>
+  </properties>
+  <data encoding="csv">
+210,211,212,213,214,215,218,222,223,224,225,226,227,230,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="7" name="goolu3" width="15" height="10">
+  <properties>
+   <property name="class" value="goolu3"/>
+  </properties>
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+256,257,258,259,260,261,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="6" name="goolu2" width="15" height="10">
+  <properties>
+   <property name="class" value="goolu2"/>
+  </properties>
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+256,257,258,259,260,261,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="5" name="goolu1" width="15" height="10">
+  <properties>
+   <property name="class" value="goolu1"/>
+  </properties>
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+256,257,258,259,260,261,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+</map>
